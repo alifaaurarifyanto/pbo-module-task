@@ -1,0 +1,14 @@
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\bin\Debug\net10.0\Tugas_5_PBO.exe
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\bin\Debug\net10.0\Tugas_5_PBO.deps.json
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\bin\Debug\net10.0\Tugas_5_PBO.runtimeconfig.json
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\bin\Debug\net10.0\Tugas_5_PBO.dll
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\bin\Debug\net10.0\Tugas_5_PBO.pdb
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.GeneratedMSBuildEditorConfig.editorconfig
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.AssemblyInfoInputs.cache
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.AssemblyInfo.cs
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.csproj.CoreCompileInputs.cache
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.dll
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\refint\Tugas_5_PBO.dll
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.pdb
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\Tugas_5_PBO.genruntimeconfig.cache
+G:\PBO\Tugas_5_PBO\Tugas_5_PBO\obj\Debug\net10.0\ref\Tugas_5_PBO.dll
